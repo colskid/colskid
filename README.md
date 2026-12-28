@@ -27,13 +27,17 @@ I enjoy working through technical problems, explaining the next steps clearly, a
 
 [**IT Support Knowledge Base**](https://github.com/colskid/IT-Support-Knowledge-Base) — Original workflows for Microsoft 365, Windows, mobile devices, authentication, and PC reimaging, with a fictional worked ticket and reusable documentation template.
 
+## Security projects
+
+- [Wireless Hacking Lab — Wifite, Aircrack-ng & Hashcat](https://github.com/colskid/Wifi-Attack)
+- [Azure SOC & Honeynet Lab](https://github.com/colskid/Cloud-SOC) — Log collection, Microsoft Sentinel, and security hardening.
+
 ## Projects & learning
 
 These personal projects document my learning in cloud, security, networking, and home technology. They are separate from my work assignments.
 
 | Project | Focus |
 | --- | --- |
-| [Azure SOC & Honeynet](https://github.com/colskid/Cloud-SOC) | Log collection, Microsoft Sentinel, and security hardening |
 | [Active Directory on Google Cloud](https://github.com/colskid/Managed-Service-MS-AD) | Windows VMs, DNS configuration, and domain membership |
 | [Windows Defender & Firewall](https://github.com/colskid/Windows-Defender-and-Firewall) | Windows endpoint protection fundamentals |
 | [Wireshark Packet Capture](https://github.com/colskid/Wireshark-Capture-Packets) | Network traffic capture and filtering |
