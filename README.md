@@ -23,6 +23,10 @@ I enjoy working through technical problems, explaining the next steps clearly, a
 - CompTIA Security+
 - AWS Certified Cloud Practitioner
 
+## IT support portfolio
+
+[**IT Support Knowledge Base**](https://github.com/colskid/IT-Support-Knowledge-Base) — Original workflows for Microsoft 365, Windows, mobile devices, authentication, and PC reimaging, with a fictional worked ticket and reusable documentation template.
+
 ## Projects & learning
 
 These personal projects document my learning in cloud, security, networking, and home technology. They are separate from my work assignments.
