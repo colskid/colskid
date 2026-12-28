@@ -27,6 +27,12 @@ I enjoy working through technical problems, explaining the next steps clearly, a
 
 [**IT Support Knowledge Base**](https://github.com/colskid/IT-Support-Knowledge-Base) — Original workflows for Microsoft 365, Windows, mobile devices, authentication, and PC reimaging, with a fictional worked ticket and reusable documentation template.
 
+## Homelab & Infrastructure
+
+I maintain a personal homelab spanning a three-node Proxmox environment, Ceph storage, Linux VMs, Docker services, and NAS-backed applications. My projects include Plex and Audiobookshelf, monitoring with Uptime Kuma and Homepage, and private remote access through Tailscale.
+
+[**Homelab Infrastructure Portfolio**](https://github.com/colskid/Homelab-Infrastructure) — Architecture, service inventory, and operational case studies covering storage recovery, container maintenance, monitoring, remote access, and staged migrations.
+
 ## Security projects
 
 - [Wireless Hacking Lab — Wifite, Aircrack-ng & Hashcat](https://github.com/colskid/Wifi-Attack)
